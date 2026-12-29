@@ -1,18 +1,11 @@
-AEES TGT Bio-Chem Study Hub — Full Notes v2
+सही की गई AEES TGT Bio-Chem website file
 
-Upload only index.html from this ZIP to the root of your existing GitHub repository and choose Commit changes. The repository's GitHub Pages deployment will publish the updated file.
+1) ZIP Extract करें.
+2) GitHub repository में Add file > Upload files खोलें.
+3) अंदर की index.html upload करें (पुरानी index.html replace होगी).
+4) Commit changes दबाएँ.
+5) 2-3 मिनट बाद website खोलें और Chrome में refresh करें.
 
-Live URL:
-https://mom909691-cyber.github.io/AEES-TGT-Bio-Chem-Study-Hub/
+Live URL: https://mom909691-cyber.github.io/AEES-TGT-Bio-Chem-Study-Hub/
 
-Included:
-- Mobile-friendly single-file study website
-- All headings/subtopics mapped from the official 3-page AEES TGT Biology/Chemistry syllabus
-- Expanded Hindi notes with English scientific terms
-- Additional exam-focus explanations for official syllabus points
-- All 7 non-subject test components, with suggested practice topics clearly distinguished from official detailed syllabus
-- Model MCQs (not verified PYQs)
-- Exam pattern: 120 questions/marks, 2 hours, no negative marking; component split from Notification 01/2026
-
-Important scope:
-These are explanatory study notes, not AEES-issued official notes or an exhaustive textbook replacement. The official syllabus PDF and recruitment notice are linked inside the website. Do not treat model questions as PYQs.
+यह fixed version है: navigation और subject cards के JavaScript syntax को ठीक किया गया है.
