@@ -1,15 +1,18 @@
-AEES TGT Bio-Chem Study Hub — Upload instructions
+AEES TGT Bio-Chem Study Hub — Full Notes v2
 
-1. Extract this ZIP.
-2. Open your GitHub repository: AEES-TGT-Bio-Chem-Study-Hub.
-3. Choose Add file > Upload files.
-4. Upload index.html (and this README if you like) to the repository root.
-5. If GitHub asks, choose Commit changes.
-6. Wait 1–3 minutes, then open:
+Upload only index.html from this ZIP to the root of your existing GitHub repository and choose Commit changes. The repository's GitHub Pages deployment will publish the updated file.
+
+Live URL:
 https://mom909691-cyber.github.io/AEES-TGT-Bio-Chem-Study-Hub/
 
-This is a mobile-friendly single-file website. It includes the official AEES TGT Bio-Chem syllabus headings, Hindi study explanations, the 7 general test components, and a small practice set.
-Important: MCQs are model practice questions, not verified PYQs. For English/Hindi/Reasoning/GK/Computer/Numerical/Teaching Methodology, the official notification gives question counts but does not provide a detailed topic-wise sub-syllabus in the same table; the site labels the suggested preparation areas accordingly.
-Official sources:
-- https://aees.gov.in/DOCUMENTS/rv/Final%20syllabus/TGT/TGT%20Bio-Chem%20Syllabus.pdf
-- https://aees.gov.in/DOCUMENTS/rv/1.%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf
+Included:
+- Mobile-friendly single-file study website
+- All headings/subtopics mapped from the official 3-page AEES TGT Biology/Chemistry syllabus
+- Expanded Hindi notes with English scientific terms
+- Additional exam-focus explanations for official syllabus points
+- All 7 non-subject test components, with suggested practice topics clearly distinguished from official detailed syllabus
+- Model MCQs (not verified PYQs)
+- Exam pattern: 120 questions/marks, 2 hours, no negative marking; component split from Notification 01/2026
+
+Important scope:
+These are explanatory study notes, not AEES-issued official notes or an exhaustive textbook replacement. The official syllabus PDF and recruitment notice are linked inside the website. Do not treat model questions as PYQs.
