@@ -1,0 +1,8 @@
+{
+  "name": "AEES TGT Bio-Chem Study Hub",
+  "short_name": "AEES Study",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#10243a",
+  "background_color": "#f3f6fa"
+}
